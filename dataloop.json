@@ -52,7 +52,7 @@
                             {
                                 "type": "Dataset",
                                 "name": "dataset",
-                                "description": "DDOE Dataset Entity"
+                                "description": "Dataset Entity"
                             },
                             {
                                 "type": "String",
@@ -63,7 +63,7 @@
                         "output": [],
                         "displayName": "Upload Annotated Dataset",
                         "displayIcon": "",
-                        "description": "Function to upload dataset to DDOE"
+                        "description": "Function to upload dataset"
                     },
                     {
                         "name": "load_unannotated",
@@ -71,7 +71,7 @@
                             {
                                 "type": "Dataset",
                                 "name": "dataset",
-                                "description": "DDOE Dataset Entity"
+                                "description": "Dataset Entity"
                             },
                             {
                                 "type": "String",
@@ -82,7 +82,7 @@
                         "output": [],
                         "displayName": "Upload Unannotated Dataset",
                         "displayIcon": "",
-                        "description": "Function to upload dataset to DDOE"
+                        "description": "Function to upload dataset"
                     }
                 ]
             }
@@ -139,29 +139,29 @@
                                     {
                                         "type": "Model",
                                         "name": "model",
-                                        "description": "DDOE Model Entity"
+                                        "description": "Model Entity"
                                     },
                                     {
                                         "type": "Dataset",
                                         "name": "dataset",
-                                        "description": "DDOE Dataset Entity"
+                                        "description": "Dataset Entity"
                                     },
                                     {
                                         "type": "Json",
                                         "name": "filters",
-                                        "description": "DDOE Filter DQL"
+                                        "description": "Filter DQL"
                                     }
                                 ],
                                 "output": [
                                     {
                                         "type": "Model",
                                         "name": "model",
-                                        "description": "DDOE Model Entity"
+                                        "description": "Model Entity"
                                     },
                                     {
                                         "type": "Dataset",
                                         "name": "dataset",
-                                        "description": "DDOE Dataset Entity"
+                                        "description": "Dataset Entity"
                                     }
                                 ],
                                 "displayName": "Evaluate a Model",
@@ -178,14 +178,14 @@
                                     {
                                         "type": "Model",
                                         "name": "model",
-                                        "description": "DDOE Model Entity"
+                                        "description": "Model Entity"
                                     }
                                 ],
                                 "output": [
                                     {
                                         "type": "Model",
                                         "name": "model",
-                                        "description": "DDOE Model Entity"
+                                        "description": "Model Entity"
                                     }
                                 ],
                                 "displayName": "Train a Model",
